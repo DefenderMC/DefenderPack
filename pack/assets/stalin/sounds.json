@@ -1,0 +1,196 @@
+{
+ "radio.button": {
+  "sounds": [
+   "stalin:radio/button"
+  ]
+ },
+ "radio.talk_start": {
+  "sounds": [
+   "stalin:radio/talk_start"
+  ]
+ },
+ "radio.talk_end": {
+  "sounds": [
+   "stalin:radio/talk_end"
+  ]
+ },
+ "radio.incoming": {
+  "sounds": [
+   "stalin:radio/incoming"
+  ]
+ },
+ "train.horn": {
+  "sounds": [
+   {
+    "name": "stalin:train/horn",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "train.start": {
+  "sounds": [
+   {
+    "name": "stalin:train/start"
+   }
+  ]
+ },
+ "train.hiss": {
+  "sounds": [
+   {
+    "name": "stalin:train/hiss"
+   }
+  ]
+ },
+ "train.brake": {
+  "sounds": [
+   {
+    "name": "stalin:train/brake"
+   }
+  ]
+ },
+ "train.beep": {
+  "sounds": [
+   {
+    "name": "stalin:train/beep"
+   }
+  ]
+ },
+ "train.run1": {
+  "sounds": [
+   {
+    "name": "stalin:train/run1",
+    "attenuation_distance": 64
+   }
+  ]
+ },
+ "train.run2": {
+  "sounds": [
+   {
+    "name": "stalin:train/run2",
+    "attenuation_distance": 64
+   }
+  ]
+ },
+ "train.run3": {
+  "sounds": [
+   {
+    "name": "stalin:train/run3",
+    "attenuation_distance": 64
+   }
+  ]
+ },
+ "train.dooropen": {
+  "sounds": [
+   {
+    "name": "stalin:train/dooropen"
+   }
+  ]
+ },
+ "train.doorclose": {
+  "sounds": [
+   {
+    "name": "stalin:train/doorclose"
+   }
+  ]
+ },
+ "train.say_next": {
+  "sounds": [
+   {
+    "name": "stalin:train/say_next"
+   }
+  ]
+ },
+ "train.say_left": {
+  "sounds": [
+   {
+    "name": "stalin:train/say_left"
+   }
+  ]
+ },
+ "train.say_right": {
+  "sounds": [
+   {
+    "name": "stalin:train/say_right"
+   }
+  ]
+ },
+ "train.say_both": {
+  "sounds": [
+   {
+    "name": "stalin:train/say_both"
+   }
+  ]
+ },
+ "train.say_closing": {
+  "sounds": [
+   {
+    "name": "stalin:train/say_closing"
+   }
+  ]
+ },
+ "train.say_last": {
+  "sounds": [
+   {
+    "name": "stalin:train/say_last"
+   }
+  ]
+ },
+ "train.whoosh1": {
+  "sounds": [
+   {
+    "name": "stalin:train/whoosh1",
+    "attenuation_distance": 40
+   }
+  ]
+ },
+ "train.whoosh2": {
+  "sounds": [
+   {
+    "name": "stalin:train/whoosh2",
+    "attenuation_distance": 40
+   }
+  ]
+ },
+ "train.p_start": {
+  "sounds": [
+   {
+    "name": "stalin:train/p_start"
+   }
+  ]
+ },
+ "train.p_run": {
+  "sounds": [
+   {
+    "name": "stalin:train/p_run"
+   }
+  ]
+ },
+ "train.p_spark": {
+  "sounds": [
+   {
+    "name": "stalin:train/p_spark"
+   }
+  ]
+ },
+ "train.p_out": {
+  "sounds": [
+   {
+    "name": "stalin:train/p_out"
+   }
+  ]
+ },
+ "train.p_wheel": {
+  "sounds": [
+   {
+    "name": "stalin:train/p_wheel"
+   }
+  ]
+ },
+ "train.p_fire": {
+  "sounds": [
+   {
+    "name": "stalin:train/p_fire"
+   }
+  ]
+ }
+}

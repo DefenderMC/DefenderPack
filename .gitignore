@@ -1,0 +1,8 @@
+/DefenderPack.zip
+scripts/build/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
