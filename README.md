@@ -1,6 +1,6 @@
 # DefenderPack 🎨
 
-**The texture pack for all Defender plugins: the train, the power stations, the radio, the music, the printer and the safe.**
+**The texture pack for all Defender plugins: the train, the power stations, the dogs, the lift, the radio, the music, the printer and the safe.**
 
 ![Some of the things in the pack](docs/pack.png)
 
@@ -61,8 +61,10 @@ To make everything again from the scripts, install `scripts/requirements.txt` fi
 python scripts/make_all.py
 ```
 
-- It takes two to three minutes and keeps the finished sounds. With `--sounds` it makes them again too. That needs `ffmpeg` with libvorbis and flite.
+- It takes about a quarter of an hour and keeps the finished sounds. With `--sounds` it makes them again too. That needs `ffmpeg` with libvorbis and flite.
 - The big text on the radio and the train is drawn with Arial, which comes with Windows. Without it the text looks different, see `scripts/fonts.py`.
+- The dogs are not made again, only copied. `scripts/pets` needs the shape of the wolf out of the game for that, and that is not in here.
+- At the end `scripts/light` makes everything smaller: it packs the pictures better and leaves out sides that nobody can see.
 - If a file in `tables` changes, copy it into the plugin too, or the buttons are in the wrong places.
 - To show names on the radio, put them into `NAMES` in `scripts/radio.py`.
 

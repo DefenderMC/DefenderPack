@@ -1,7 +1,1 @@
-{
-  "pack": {
-    "description": "DefenderPack",
-    "min_format": 97,
-    "max_format": 120
-  }
-}
+{"pack":{"description":"DefenderPack","min_format":97,"max_format":120}}

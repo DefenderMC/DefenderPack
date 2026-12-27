@@ -1,1 +1,1 @@
-{"hand_animation_on_swap": false, "model": {"type": "minecraft:condition", "property": "minecraft:using_item", "on_false": {"type": "minecraft:model", "model": "stalin:item/radio_4_n2"}, "on_true": {"type": "minecraft:model", "model": "stalin:item/radio_4_talk"}}}
+{"hand_animation_on_swap":false,"model":{"type":"minecraft:condition","property":"minecraft:using_item","on_false":{"type":"minecraft:model","model":"stalin:item/radio_4_n2"},"on_true":{"type":"minecraft:model","model":"stalin:item/radio_4_talk"}}}

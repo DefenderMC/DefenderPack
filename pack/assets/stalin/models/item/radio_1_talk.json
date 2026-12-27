@@ -1,1 +1,1 @@
-{"parent": "stalin:item/radio_base_talk", "textures": {"s": "stalin:item/radio_1_talk"}}
+{"parent":"stalin:item/radio_base_talk","textures":{"s":"stalin:item/radio_1_talk","w":"stalin:item/radio_wave_talk"}}
